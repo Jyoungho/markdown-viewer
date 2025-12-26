@@ -1,0 +1,15 @@
+[project]
+name = "markdown-viewer"
+version = "0.1.0"
+description = "터미널에서 마크다운을 예쁘게 보여주는 뷰어"
+requires-python = ">=3.8"
+dependencies = [
+    "rich>=13.7.0",
+    "click>=8.1.7",
+]
+
+[project.scripts]
+mdview = "mdview:main"
+
+[tool.uv]
+package = false
